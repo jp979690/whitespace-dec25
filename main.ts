@@ -18,3 +18,5 @@ for (let i = 0; i < buf.length; i++) {
 }
 mkdirSync(outDir, { recursive: true });
 writeFileSync(outDir + "/" + name.replace(/\.[^.]*$/, "") + ".out", out.subarray(0, o));
+
+// Revision 2026-12-25: re-ran the public example, output verified.
